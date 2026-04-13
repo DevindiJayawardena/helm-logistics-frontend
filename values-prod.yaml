@@ -1,0 +1,13 @@
+replicaCount: 3
+
+image:
+  repository: logistics-frontend
+  tag: prod
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
+
+env:
+  APP_ENV: prod
